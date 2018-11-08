@@ -18,6 +18,7 @@ The camera's should be positioned such that:
 # Camera specs
 
 Depending on whether we want to use infrared to track the game components, an easily removable IR filter could be advisable.
+
 The frame rate needs to be high enough to be able to track extremely fast shots. 120fps seems sufficient for most. Also it needs to be able to do this in a high enough resolution; considering the table is 142cm in length, a 1280 pixel wide image from the most optimal position (i.e. directly above the center of the field, facing straight down, assuming an isometric projection and no lens distortion) could theoretically yield a precision of 1.1mm, though in reality this will probably be far less precise.
 
 # Concerns
