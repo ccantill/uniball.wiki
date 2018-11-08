@@ -11,6 +11,6 @@ The goal of the camera system is to be able to:
 
 The camera's should be positioned such that:
 
-- there is enough separation between the cameras to reasonably accurately determine the height of the ball
-- there is maximum visibility of the ball when it traverses underneath the bars
+- there is enough separation between the cameras to reasonably accurately determine the position of the ball in all three known spatial dimensions
+- there is maximum visibility of the ball when it travels underneath the bars
 - there is minimal obstruction by players' opaque heads
